@@ -22,6 +22,7 @@ class endstats(minqlx.Plugin):
 
         self.best_rail_accuracy_names = []
         self.best_rail_accuracy = 0
+
         self.best_rail_hits = 0
         self.best_rail_shots = 0
 
@@ -120,6 +121,7 @@ class endstats(minqlx.Plugin):
                     self.best_rail_accuracy = player_rail_accuracy
                     self.best_rail_hits = player_rail_hits
                     self.best_rail_shots = player_rail_shots
+
                 elif player_rail_accuracy == self.best_rail_accuracy:
                     self.best_rail_accuracy_names.append(player_name)
 
@@ -244,7 +246,6 @@ class endstats(minqlx.Plugin):
         self.best_rail_accuracy = 0
         self.best_rail_hits = 0
         self.best_rail_shots = 0
-
         self.most_pummels_names = []
         self.most_pummels = 0
 
