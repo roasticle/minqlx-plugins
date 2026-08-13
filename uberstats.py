@@ -453,7 +453,7 @@ class uberstats(minqlx.Plugin):
         for i, player_name in enumerate(self.most_lines_of_chat_names):
           record_response = self.check_record("most_lines_of_chat", float(self.most_lines_of_chat), player_name)
           stats_output += "^7" + player_name
-          if len(self.most_world_deaths_names) > 1 and len(self.most_lines_of_chat_names) - 1 != i:
+          if len(self.most_lines_of_chat_names) > 1 and len(self.most_lines_of_chat_names) - 1 != i:
             stats_output += ", "
         stats_output += "^2 - {} lines of chat".format(self.most_lines_of_chat)
         self.msg(record_response + stats_output)
